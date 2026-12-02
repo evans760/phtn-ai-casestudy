@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>phtn.ai case study · Thomas Evans</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="How I turned an engineer built agent platform from showing everything into one that tells people what to do next." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="When an AI agent acts inside a bank, who decided, and can anyone prove it?" property="og:title"/>
+<meta content="How I turned an engineer built agent platform from showing everything into one that tells people what to do next." property="og:description"/>
+<meta content="assets/og-image.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="data:," rel="icon"/>
+<link href="css/site.css" rel="stylesheet"/>
+<script defer="" src="js/site.js"></script></head>
+<body><header class="site-head"><div class="wrap"><a class="name" href="#s01">Thomas Evans</a><span class="sub">phtn.ai case study</span></div></header><main><section class="s hero" id="s01"><div class="in" style="padding-right:0">
+<div class="row grow" style="gap:0">
+<div style="width:calc(700*var(--k));display:flex;flex-direction:column;padding-right:calc(40*var(--k))">
+<span class="eyebrow">Case study · phtn.ai</span>
+<h1 style="font-size:calc(58*var(--fm) + var(--fa))">When an AI agent acts inside a bank, who decided, and can anyone prove it?</h1>
+<p style="font-size:calc(26*var(--fm) + var(--fa));font-weight:700;color:var(--ink);margin-top:calc(34*var(--k));line-height:1.3">0 to 1 Agentic Platform for Automating Complex Workflows</p>
+<p class="lede" style="font-size:calc(20*var(--fm) + var(--fa));margin-top:calc(12*var(--k))">How I turned an engineer built agent platform from showing everything into one that tells people what to do next.</p>
+<p style="margin-top:auto;font-size:calc(16*var(--fm) + var(--fa));line-height:1.6;color:var(--ink3)"><b style="color:var(--ink2)">Photon</b> · digital engineering since 2007 · 8,500+ engineers · financial services, retail, pharma and healthcare<br/><b style="color:var(--ink2)">phtn.ai</b> · Photon's enterprise agent platform · launch client: a global tier 1 bank</p>
+</div>
+<div class="col" style="position:relative"><div class="shot hero-shot" style="position:absolute;left:0;top:calc(70*var(--k));width:calc(900*var(--k));height:calc(475*var(--k));border-radius:calc(14*var(--k));border-color:#333"><img alt="Concept: AIOps dashboard with top priorities first, the Hallucination Rate priority card, activity cards and the AIOps assistant" decoding="async" height="1055" src="assets/dashboard-aiops-new.webp" width="2000"/></div></div>
+</div>
+
+</div></section><section class="s dark" id="s02"><div class="in">
+<span class="eyebrow">Who I work for · Photon</span>
+<h2>Photon builds digital products for some of the world's biggest brands. phtn.ai is its agent platform.</h2>
+<div class="row grow" style="margin-top:calc(34*var(--k));gap:calc(48*var(--k))">
+<div class="col" style="display:flex;flex-direction:column">
+<div class="row stat-row" style="gap:calc(16*var(--k))">
+<div class="col card" style="background:#1c1c1c;border-color:#333;padding:calc(20*var(--k)) calc(22*var(--k))"><div class="num" style="color:#fff;font-size:calc(44*var(--fm) + var(--fa))">2007</div><p style="font-size:calc(15*var(--fm) + var(--fa));margin-top:calc(6*var(--k))">founded</p></div>
+<div class="col card" style="background:#1c1c1c;border-color:#333;padding:calc(20*var(--k)) calc(22*var(--k))"><div class="num" style="color:#fff;font-size:calc(44*var(--fm) + var(--fa))">8,500+</div><p style="font-size:calc(15*var(--fm) + var(--fa));margin-top:calc(6*var(--k))">engineers</p></div>
+<div class="col card" style="background:#1c1c1c;border-color:#333;padding:calc(20*var(--k)) calc(22*var(--k))"><div class="num" style="color:#fff;font-size:calc(44*var(--fm) + var(--fa))">40%</div><p style="font-size:calc(15*var(--fm) + var(--fa));margin-top:calc(6*var(--k))">of the Fortune 100 as clients</p></div>
+</div>
+<p style="margin-top:auto;font-size:calc(18*var(--fm) + var(--fa))">Strategy, experience and engineering for financial services, retail, consumer goods, restaurants, pharma and healthcare.</p>
+<div class="label" style="margin-top:auto;color:#8a867f">Some of Photon's clients</div>
+<div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:calc(6*var(--k)) calc(22*var(--k));overflow:hidden;margin-top:calc(10*var(--k));border-top:1px solid #333;padding-top:calc(14*var(--k))"><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="Microsoft" decoding="async" height="76" loading="lazy" src="assets/clients/microsoft.png" style="max-height:calc(40*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="352"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="Samsung" decoding="async" height="52" loading="lazy" src="assets/clients/samsung.png" style="max-height:calc(34*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="354"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="Intel" decoding="async" height="110" loading="lazy" src="assets/clients/intel.png" style="max-height:calc(34*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="166"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="Cisco" decoding="async" height="100" loading="lazy" src="assets/clients/cisco.png" style="max-height:calc(34*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="190"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="HP" decoding="async" height="110" loading="lazy" src="assets/clients/hp.png" style="max-height:calc(34*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="110"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="Coca-Cola HBC" decoding="async" height="50" loading="lazy" src="assets/clients/cocacola.png" style="max-height:calc(40*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="164"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="GSK" decoding="async" height="84" loading="lazy" src="assets/clients/gsk.png" style="max-height:calc(40*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="280"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="Johnson &amp; Johnson" decoding="async" height="77" loading="lazy" src="assets/clients/jnj.png" style="max-height:calc(34*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="382"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="Bayer" decoding="async" height="110" loading="lazy" src="assets/clients/bayer.png" style="max-height:calc(40*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="110"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="Walgreens" decoding="async" height="82" loading="lazy" src="assets/clients/walgreens.png" style="max-height:calc(34*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="400"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="Darden" decoding="async" height="106" loading="lazy" src="assets/clients/darden.png" style="max-height:calc(34*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="400"/></div><div style="display:grid;place-items:center;height:calc(64*var(--k))"><img alt="Kohler" decoding="async" height="78" loading="lazy" src="assets/clients/kohler.png" style="max-height:calc(34*var(--k));max-width:100%;object-fit:contain;opacity:.9" width="368"/></div></div>
+</div>
+<div style="width:calc(620*var(--k))"><div class="shot" style="height:100%;border-color:#333"><img alt="Photon website: We Are Photon. We work with 40% of the Fortune 100" decoding="async" height="1125" loading="lazy" src="assets/photon-home.webp" width="1800"/></div></div>
+</div>
+</div></section><section class="s" id="s03"><div class="in">
+<span class="eyebrow">Context</span>
+<h2>One platform, three jobs, and a bank as the first customer.</h2>
+<div class="row grow" style="margin-top:calc(40*var(--k));gap:calc(26*var(--k))">
+<div class="col"><div class="shot" style="height:calc(410*var(--k))"><img alt="Agent Studio concept: building an agent from a plain description in chat" decoding="async" height="1080" loading="lazy" src="assets/be-chat.webp" width="1920"/></div><h3 style="margin-top:calc(22*var(--k))">Agent Studio </h3><p>Build an agent from a plain description.</p></div>
+<div class="col"><div class="shot" style="height:calc(410*var(--k));outline:3px solid #111;outline-offset:calc(6*var(--k))"><img alt="Restyled AIOps dashboard, 24 widgets at equal weight" decoding="async" height="3799" loading="lazy" src="assets/v3-aiops.webp" width="1920"/></div><h3 style="margin-top:calc(22*var(--k))">Agent Management </h3><p>Govern, monitor and scale every agent.</p></div>
+<div class="col"><div class="shot" style="height:calc(410*var(--k))"><img alt="Agent Marketplace catalog of reusable agents" decoding="async" height="1500" loading="lazy" src="assets/hires/catalog.webp" width="2400"/></div><h3 style="margin-top:calc(22*var(--k))">Agent Marketplace</h3><p>Reuse agents instead of rebuilding them.</p></div>
+</div>
+<p style="margin-top:calc(8*var(--k))">I work directly with the <b>CTO, founders and VP of Product</b>, in a culture where engineering leads. The job: find where design can <b>shape direction</b>, not just carry it out.</p>
+
+</div></section><section class="s alt" id="s04"><div class="in">
+<span class="eyebrow">The handoff </span>
+<h2>I inherited a prototype that showed everything and said nothing.</h2>
+<div class="row grow" style="margin-top:calc(40*var(--k));gap:calc(22*var(--k))">
+<div class="col"><div class="shot" style="height:calc(450*var(--k))"><img alt="Before: AIOps prototype, 16 modules at the same visual weight" decoding="async" height="1648" loading="lazy" src="assets/before-aiops.webp" width="1600"/></div><p class="cap"><b>AIOps</b> · 16 modules</p></div>
+<div class="col"><div class="shot" style="height:calc(450*var(--k))"><img alt="Before: TechOps prototype, 17 modules" decoding="async" height="2254" loading="lazy" src="assets/before-techops.webp" width="1600"/></div><p class="cap"><b>TechOps</b> · 17 modules</p></div>
+<div class="col"><div class="shot" style="height:calc(450*var(--k))"><img alt="Before: FinOps prototype, 20 modules" decoding="async" height="3010" loading="lazy" src="assets/before-finops.webp" width="1600"/></div><p class="cap"><b>FinOps</b> · 20 modules</p></div>
+<div style="width:calc(290*var(--k));display:flex;flex-direction:column;justify-content:center;padding-left:calc(10*var(--k))">
+<div class="num" style="font-size:calc(96*var(--fm) + var(--fa))">53</div>
+<p style="margin-top:calc(14*var(--k))">modules, all at the <b>same visual weight</b>. Already in demos with the bank.</p>
+</div>
+</div>
+<div class="thru"><span class="k">Showing everything → what to do next</span><span>Where we started: <b>53 modules, and no next step.</b></span></div>
+
+</div></section><section class="s" id="s05"><div class="in">
+<span class="eyebrow">Shaping direction</span>
+<h2>Meet people where the work happens today, then remove steps.</h2>
+<div class="pgrid">
+<div class="head"><span class="arrow">→</span><h3>Manual</h3><span class="tag">How the work runs today</span></div>
+<div class="head"><span class="arrow">→</span><h3>Digital</h3><span class="tag built">In progress</span></div>
+<div class="head"><h3>Tool agnostic</h3><span class="tag">Vision</span></div>
+<div><dt>How people work</dt><dd>Check several tools, copy numbers into spreadsheets, chase approvals over email.</dd></div>
+<div><dt>How people work</dt><dd>One platform, styled to the brand, then organised around what needs action first.</dd></div>
+<div><dt>How people work</dt><dd>Ask "what needs me, and why?" and get an answer from any connected tool or LLM.</dd></div>
+<div><dt>Where the decision lives</dt><dd>In someone's head.</dd></div>
+<div><dt>Where the decision lives</dt><dd>On a prioritised screen, with the evidence and sign off recorded.</dd></div>
+<div><dt>Where the decision lives</dt><dd>Wherever the person is, with sign off and the audit trail still enforced.</dd></div>
+<div><dt>Design job</dt><dd>Map the real workflow and its approval points first.</dd></div>
+<div><dt>Shipping as</dt><dd>Visual style now, information hierarchy next.</dd></div>
+<div><dt>Shipping as</dt><dd>Chat first. Nodes stay inspectable, but they're no longer the front door.</dd></div>
+</div>
+<p style="margin-top:calc(20*var(--k));font-size:calc(18*var(--fm) + var(--fa))"><b>Leadership adopted this direction.</b> A bank won't jump from spreadsheets to autonomous agents. Each step earns the trust the next one needs.</p>
+
+</div></section><section class="s alt" id="s06"><div class="in">
+<span class="eyebrow">Scope</span>
+<h2>What I owned, end to end.</h2>
+<div class="row grow" style="margin-top:calc(30*var(--k));gap:calc(18*var(--k))">
+<div class="col"><div class="shot" style="height:calc(400*var(--k))"><img alt="Agent onboarding flow for the data scientist" decoding="async" height="1500" loading="lazy" src="assets/hires/onboarding.webp" style="object-position:right top" width="2400"/></div><h3 style="margin-top:calc(18*var(--k));font-size:calc(21*var(--fm) + var(--fa))">Agent onboarding <span class="tag built" style="vertical-align:middle;margin-left:calc(6*var(--k))">Built</span></h3><p class="cap" style="margin-top:0">Data scientist</p></div>
+<div class="col"><div class="shot" style="height:calc(400*var(--k))"><img alt="AIOps dashboard concept with ranked priorities" decoding="async" height="1055" loading="lazy" src="assets/dashboard-aiops-new.webp" width="2000"/></div><h3 style="margin-top:calc(18*var(--k));font-size:calc(21*var(--fm) + var(--fa))">Dashboards <span class="tag concept" style="vertical-align:middle;margin-left:calc(6*var(--k))">Concept</span></h3><p class="cap" style="margin-top:0">Business expert</p></div>
+<div class="col"><div class="shot" style="height:calc(400*var(--k))"><img alt="Audit trail screen filtered by feature, person and severity" decoding="async" height="1500" loading="lazy" src="assets/hires/audit.webp" width="2400"/></div><h3 style="margin-top:calc(18*var(--k));font-size:calc(21*var(--fm) + var(--fa))">Audit trail <span class="tag built" style="vertical-align:middle;margin-left:calc(6*var(--k))">Built</span></h3><p class="cap" style="margin-top:0">Risk manager</p></div>
+<div class="col"><div class="shot" style="height:calc(400*var(--k))"><img alt="KYS case view for the analyst" decoding="async" height="1500" loading="lazy" src="assets/hires/kys-case.webp" width="2400"/></div><h3 style="margin-top:calc(18*var(--k));font-size:calc(21*var(--fm) + var(--fa))">KYS bank app <span class="tag built" style="vertical-align:middle;margin-left:calc(6*var(--k))">Built</span></h3><p class="cap" style="margin-top:0">Analyst, checker, manager</p></div>
+</div>
+<div class="row owned-row" style="gap:calc(40*var(--k));align-items:flex-start">
+<div class="col"><div class="label">Also mine</div><p style="font-size:calc(17*var(--fm) + var(--fa))">Business Expert flow · Agent Studio chat · Approvals Center · users and roles · trace comments</p></div>
+<div class="col"><div class="label">Contributed</div><p style="font-size:calc(17*var(--fm) + var(--fa))">Marketing site · node canvas direction · alerts · evaluations</p></div>
+<div style="width:calc(470*var(--k))"><div aria-hidden="true" class="label label-spacer"> </div><p style="font-size:calc(17*var(--fm) + var(--fa))"><b>Speed over polish, on purpose.</b> The marketing site and product V2 launched quickly to get real feedback.</p></div>
+</div>
+
+</div></section><section class="s" id="s07"><div class="in">
+<span class="eyebrow">The hard truth</span>
+<h2>I audited it, and told leadership plainly: too cumbersome, too overloaded.</h2>
+<div class="row grow" style="margin-top:calc(30*var(--k));gap:calc(80*var(--k));align-items:center">
+<div style="width:calc(420*var(--k))">
+<div class="num" style="font-size:calc(150*var(--fm) + var(--fa));letter-spacing:calc(-5*var(--fm))">50</div>
+<p style="margin-top:calc(12*var(--k));font-size:calc(22*var(--fm) + var(--fa))">findings across three audits of the working prototype: dashboards, the agent catalog and platform engineer workflows.</p>
+</div>
+<div class="col">
+<div class="bar"><span>Critical</span><span class="b" style="width:calc(11/17*100%);background:var(--crit)"></span><span>11</span></div>
+<div class="bar"><span>High</span><span class="b" style="width:100%;background:var(--high)"></span><span>17</span></div>
+<div class="bar"><span>Medium</span><span class="b" style="width:calc(16/17*100%);background:var(--med)"></span><span>16</span></div>
+<div class="bar"><span>Low</span><span class="b" style="width:calc(6/17*100%);background:var(--low)"></span><span>6</span></div>
+<p style="margin-top:calc(34*var(--k));font-size:calc(18*var(--fm) + var(--fa))">Dashboards <b>20</b>  ·  Agent catalog <b>26</b>  ·  Platform engineer workflows <b>4</b></p>
+</div>
+</div>
+<div class="row" style="gap:calc(28*var(--k));margin-bottom:calc(6*var(--k))">
+<div class="col card" style="padding:calc(20*var(--k)) calc(24*var(--k))"><div class="label">Me</div><p style="font-size:calc(16.5*var(--fm) + var(--fa))">Explored the prototype by hand and captured every issue with a screenshot.</p></div>
+<div class="col card" style="padding:calc(20*var(--k)) calc(24*var(--k))"><div class="label">AI</div><p style="font-size:calc(16.5*var(--fm) + var(--fa))">Clustered issues into themes, drafted reports, the risk register and keep, stop, start.</p></div>
+<div class="col card" style="padding:calc(20*var(--k)) calc(24*var(--k))"><div class="label">Me</div><p style="font-size:calc(16.5*var(--fm) + var(--fa))">Set every severity, tied each issue to the workflow, chose what leadership saw.</p></div>
+<div style="width:calc(250*var(--k));display:flex;align-items:center"><div class="tools"><span class="k">Tools</span><span class="t"><img alt="" decoding="async" loading="lazy" src="assets/logos/lh-claude-color.svg"/>Claude</span><span class="t"><img alt="" class="mono" decoding="async" loading="lazy" src="assets/logos/figma.svg"/>Figma</span></div></div>
+</div>
+</div></section><section class="s alt" id="s08"><div class="in">
+<span class="eyebrow">The hard truth</span>
+<h2>Three findings that made the case.</h2>
+<div class="row grow" style="margin-top:calc(36*var(--k));gap:calc(26*var(--k))">
+<div class="col">
+<div class="crop" role="img" style="height:calc(380*var(--k));background-image:url(assets/before-techops.webp);background-size:210%;background-position:12% 41%"></div>
+<h3 style="margin-top:calc(24*var(--k))">Red meant "no data"</h3>
+<p>Not "incident". At 2am, that's how real alerts get ignored.</p>
+</div>
+<div class="col">
+<div class="crop" role="img" style="height:calc(380*var(--k));background-image:url(assets/before-finops.webp);background-size:260%;background-position:16% 4.2%"></div>
+<h3 style="margin-top:calc(24*var(--k))">"Budget 0%", in green</h3>
+<p>No budget existed at all. Zero looked healthy.</p>
+</div>
+<div class="col">
+<div class="crop" role="img" style="height:calc(380*var(--k));background-image:url(assets/before-finops.webp);background-size:190%;background-position:22% 73%"></div>
+<h3 style="margin-top:calc(24*var(--k))">1 agent, 99% of spend</h3>
+<p>The most useful fact sat at the very bottom.</p>
+</div>
+</div>
+
+</div></section><section class="s" id="s09"><div class="in">
+<span class="eyebrow">The hard truth</span>
+<div class="row" style="margin-top:calc(22*var(--k));gap:calc(20*var(--k))">
+<div class="col card" style="padding:calc(24*var(--k)) calc(28*var(--k))"><h3 style="font-size:calc(20*var(--fm) + var(--fa))">Risk register</h3><p style="font-size:calc(17*var(--fm) + var(--fa))">What breaks if we don't fix it.</p></div>
+<div class="col card" style="padding:calc(24*var(--k)) calc(28*var(--k))"><h3 style="font-size:calc(20*var(--fm) + var(--fa))">Keep, stop, start</h3><p style="font-size:calc(17*var(--fm) + var(--fa))">What to protect, cut and add.</p></div>
+<div class="col card" style="padding:calc(24*var(--k)) calc(28*var(--k))"><h3 style="font-size:calc(20*var(--fm) + var(--fa))">Roadmap by effort</h3><p style="font-size:calc(17*var(--fm) + var(--fa))">Ten fixes, quick wins first.</p></div>
+</div>
+<div class="row grow" style="gap:calc(48*var(--k));margin-top:calc(30*var(--k));margin-bottom:calc(56*var(--k))">
+<div class="col" style="display:flex;flex-direction:column">
+<div class="label">The principle I set</div>
+<div class="principle" style="font-size:calc(60*var(--fm) + var(--fa));font-weight:800;line-height:1.08;letter-spacing:calc(-1.5*var(--fm));margin-top:calc(12*var(--k))">Not everything is needed all the time.</div>
+<div style="margin-top:auto;margin-bottom:auto;padding-bottom:calc(24*var(--k))"><div class="label">The turning point</div><p style="font-size:calc(21*var(--fm) + var(--fa))">The team shipped the quick fixes. Then the structural fix stalled: the priority became a <b>quick launch to get feedback</b>. <b style="font-size:calc(21*var(--fm) + var(--fa));display:block;margin-top:calc(24*var(--k))">So I stopped waiting, and built the hierarchy into the work that was shipping anyway: the restyle and the bank launch.</b></p></div>
+</div>
+<div style="width:calc(700*var(--k));display:flex;flex-direction:column;justify-content:flex-end;gap:calc(14*var(--k))">
+<div class="shot" style="height:calc(400*var(--k))"><img alt="Shipped FinOps quick fixes: empty states with guidance and a real budget" decoding="async" height="1500" loading="lazy" src="assets/hires/finops.webp" width="2400"/></div>
+<p class="cap" style="margin:0"><span class="tag built" style="margin-right:calc(8*var(--k));vertical-align:1px">Built</span>Shipped quick fixes: empty states with guidance, a real budget, and a designed 404 page.</p>
+</div>
+</div>
+<div class="thru"><span class="k">Showing everything → what to do next</span><span>First move: <b>decide what can wait.</b></span></div>
+
+</div></section><section class="s" id="s10"><div class="in">
+<span class="eyebrow">Closing the loop</span>
+<h2>Three findings, and what each one led to.</h2>
+<div class="fl">
+<div>
+<div class="th"><span class="tag before">Before</span></div><div class="im"><img alt="Before: red status meaning no data" decoding="async" height="324" loading="lazy" src="assets/v8/f1-before.webp" width="810"/></div>
+<div class="dn">↓</div>
+<div class="th"><span class="tag built">Shipped</span></div><div class="im"><img alt="After: empty state with guidance" decoding="async" height="244" loading="lazy" src="assets/v8/f1-after.webp" width="609"/></div>
+<h3 style="margin-top:calc(22*var(--k))">Red meant “no data”</h3>
+<p style="font-size:calc(18*var(--fm) + var(--fa))"><b>Led to:</b> empty states with guidance, shipped as a quick fix. Colour meaning is addressed in the hierarchy concept: red means action required, nothing else.</p>
+</div>
+<div>
+<div class="th"><span class="tag before">Before</span></div><div class="im"><img alt="Before: Budget 0% shown in green" decoding="async" height="260" loading="lazy" src="assets/v8/f2-before.webp" width="650"/></div>
+<div class="dn">↓</div>
+<div class="th"><span class="tag built">Shipped</span></div><div class="im"><img alt="After: a real budget" decoding="async" height="234" loading="lazy" src="assets/v8/f2-after.webp" width="586"/></div>
+<h3 style="margin-top:calc(22*var(--k))">“Budget 0%”, in green</h3>
+<p style="font-size:calc(18*var(--fm) + var(--fa))"><b>Led to:</b> a real budget, shipped as a quick fix. Zero no longer looks healthy when no budget exists.</p>
+</div>
+<div>
+<div class="th"><span class="tag before">Before</span></div><div class="im"><img alt="Before: one agent with 99% of spend listed at the bottom" decoding="async" height="310" loading="lazy" src="assets/v8/f3-before.webp" style="object-position:left center" width="775"/></div>
+<div class="dn">↓</div>
+<div class="th"><span class="tag concept">Concept</span></div><div class="im"><img alt="After: hierarchy concept with Tier 1 ranked priorities first" decoding="async" height="857" loading="lazy" src="assets/v8/f3-after.webp" style="object-position:left top" width="2097"/></div>
+<h3 style="margin-top:calc(22*var(--k))">1 agent, 99% of spend</h3>
+<p style="font-size:calc(18*var(--fm) + var(--fa))"><b>Led to:</b> addressed in the hierarchy concept. Tier 1 ranks what needs action, so the most important fact comes first, not at the very bottom.</p>
+</div>
+</div>
+</div></section><section class="s alt" id="s11"><div class="in">
+<span class="eyebrow">Change map</span>
+<h2>What I changed, and why.</h2>
+<div style="margin-top:calc(26*var(--k))">
+<table class="cm">
+<colgroup><col style="width:24%"/><col style="width:33%"/><col style="width:30%"/><col style="width:13%"/></colgroup>
+<tr><th>Problem</th><th>What I changed</th><th>Why</th><th>Status</th></tr>
+<tr><td data-label="Problem">53 modules, all at the same visual weight</td><td data-label="What I changed">The principle I set: <b>not everything is needed all the time.</b> Then a hierarchy: Act, then Context, then Investigate.</td><td data-label="Why">Everyone shows more. Nobody says what to do first.</td><td data-label="Status"><span class="tag concept">Concept</span></td></tr>
+<tr><td data-label="Problem">Red meant “no data”. “Budget 0%”, in green</td><td data-label="What I changed">Quick fixes: empty states with guidance, a real budget, and a designed 404 page.</td><td data-label="Why">A roadmap by effort: ten fixes, quick wins first.</td><td data-label="Status"><span class="tag built">Shipped</span></td></tr>
+<tr><td data-label="Problem">System roles treated as people</td><td data-label="What I changed">Three job based personas, mapped from creation to audit, with explicit hand offs.</td><td data-label="Why">A business user shouldn't need the same Agent Studio as an engineer.</td><td data-label="Status"><span class="tag built">Shipped</span><small>as a direction</small></td></tr>
+<tr><td data-label="Problem">Agent Studio: a 5 step wizard and a node canvas</td><td data-label="What I changed">A conversational Agent Studio. Start from intent, AI does the assembly, then test and submit for review.</td><td data-label="Why">Should a business user have to build an orchestration at all?</td><td data-label="Status"><span class="tag concept">Concept</span><small>designed and prototyped</small></td></tr>
+<tr><td data-label="Problem">Onboarding showed 3 steps, asked for step 2 details on step 1</td><td data-label="What I changed">5 honest steps, a manual path, and Continue waits for valid input.</td><td data-label="Why">The old wizard lied about its own steps.</td><td data-label="Status"><span class="tag built">Shipped</span></td></tr>
+<tr><td data-label="Problem">21 roles and 111 permissions, no clear view</td><td data-label="What I changed">Users and roles: one place to see and change who can build, deploy and approve.</td><td data-label="Why">A bank can't adopt agents it can't govern.</td><td data-label="Status"><span class="tag built">Shipped</span></td></tr>
+<tr><td data-label="Problem">Approvals in email threads</td><td data-label="What I changed">Approvals Center: every request waiting on a human in one queue, with the evidence next to the decision.</td><td data-label="Why">Agents will touch money and client data. Nothing high risk runs alone.</td><td data-label="Status"><span class="tag built">Shipped</span></td></tr>
+<tr><td data-label="Problem">No answer to “who did what, and when?”</td><td data-label="What I changed">Audit trail: the answer in seconds, filtered by feature, person and severity.</td><td data-label="Why">Regulators ask who did what and when.</td><td data-label="Status"><span class="tag built">Shipped</span></td></tr>
+<tr><td data-label="Problem">The bank's first use case</td><td data-label="What I changed">KYS, Know Your Supplier: AI due diligence with a second pair of eyes on every case.</td><td data-label="Why">Maker and checker: a second person approves anything high risk.</td><td data-label="Status"><span class="tag built">Shipped</span></td></tr>
+</table>
+</div>
+<div class="foot"><span>Shipped means built in the bank environment. The product isn't live yet, so this is a record of design changes, not usage results.</span></div>
+</div></section><section class="s" id="s12"><div class="in">
+<span class="eyebrow">Decision</span>
+<h2 style="font-size:calc(56*var(--fm) + var(--fa));max-width:calc(1200*var(--k))">Personas by job, not by permission.</h2>
+<p class="lede" style="margin-top:calc(16*var(--k))">With product leadership and engineering.</p>
+<div class="dgrid"><div><div class="label">Problem</div><p>My audit found the product treated system roles as people: lots of role views, no one landing on what their job needed.</p></div><div><div class="label">I chose</div><p>Three job based personas, mapped from creation to audit, with explicit hand offs between them.</p></div><div><div class="label">Why</div><p>A business user shouldn't need the same Agent Studio as an engineer. This opened the door to a conversational studio.</p></div></div>
+
+</div></section><section class="s alt" id="s13"><div class="in">
+<span class="eyebrow">Who it's for</span>
+<h2>Three people: one decides, one builds, one governs.</h2>
+<div class="pg">
+<div class="card"><span class="tag">Non technical</span><h3>Business Expert</h3><p class="q">"What needs me, and why?"</p><p class="d">Describes needs in plain language. Approves or rejects what agents recommend.</p><p class="w">Business Expert flow · dashboards · chat</p></div>
+<div class="card"><span class="tag">Technical</span><h3>Data Scientist</h3><p class="q">"Is this agent good enough to trust?"</p><p class="d">Builds, tests and tunes agents. Takes the hand off from the business.</p><p class="w">Onboarding · evaluations · traces</p></div>
+<div class="card"><span class="tag">Very technical · super admin</span><h3>IT and Risk Manager</h3><p class="q">"Can I prove what happened?"</p><p class="d">Decides who can act, and what agents may do on their own.</p><p class="w">Users and roles · approvals · audit trail</p></div>
+</div>
+<div class="foot"><span>Working personas from non technical, technical and super admin hypotheses. Not yet validated with research.</span></div>
+</div></section><section class="s" id="s14"><div class="in">
+<span class="eyebrow">Market check</span>
+<h2>Everyone shows more. Nobody says what to do first.</h2>
+<div style="display:flex;gap:calc(24*var(--k));align-items:center;margin-top:calc(12*var(--k))"><p style="font-size:calc(19*var(--fm) + var(--fa))">14 platforms reviewed by hand. Three made the point.</p><div class="tools"><span class="k">Method</span><span class="t">Manual review</span><span class="t"><img alt="" class="mono" decoding="async" loading="lazy" src="assets/logos/figma.svg"/>Figma</span></div></div>
+<div class="row grow" style="margin-top:calc(26*var(--k));gap:calc(44*var(--k))">
+<div style="width:calc(820*var(--k))">
+<div class="lg"><img alt="" decoding="async" loading="lazy" src="assets/logos/datadog.svg"/>Datadog <span class="tag" style="margin-left:calc(6*var(--k))">Powerful, but a metric wall</span></div>
+<div class="cp"><img alt="Datadog dashboard: big numbers with no target and six dense charts" decoding="async" height="330" loading="lazy" src="assets/comp-datadog-crop.webp" width="652"/><svg preserveaspectratio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible" viewbox="0 0 100 100"><ellipse cx="41" cy="35" fill="none" rx="11" ry="27" stroke="#c2410c" stroke-width="3.5" vector-effect="non-scaling-stroke"></ellipse></svg><span class="mk" style="left:30%;top:9%;background:#c2410c">1</span><svg preserveaspectratio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible" viewbox="0 0 100 100"><ellipse cx="75" cy="31" fill="none" rx="25" ry="22" stroke="#c2410c" stroke-width="3.5" vector-effect="non-scaling-stroke"></ellipse></svg><span class="mk" style="left:52%;top:9%;background:#c2410c">2</span></div>
+<div class="row" style="gap:calc(24*var(--k))">
+<div class="note col"><i style="background:#c2410c">1</i><span>Big numbers with no target. Is 712 good or bad?</span></div>
+<div class="note col"><i style="background:#c2410c">2</i><span>Six dense charts, and no takeaway.</span></div>
+</div>
+</div>
+<div class="col" style="display:flex;flex-direction:column;gap:calc(16*var(--k))">
+<div>
+<div class="lg"><img alt="" decoding="async" loading="lazy" src="assets/logos/replit.svg"/>Replit <span class="tag" style="margin-left:calc(6*var(--k))">Clean home, heavy detail</span></div>
+<div class="cp" style="width:calc(330*var(--k))"><img alt="Replit usage page: raw line items before any summary" decoding="async" height="186" loading="lazy" src="assets/comp-replit-crop.webp" width="372"/><svg preserveaspectratio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible" viewbox="0 0 100 100"><ellipse cx="50" cy="24" fill="none" rx="52" ry="22" stroke="#c2410c" stroke-width="3.5" vector-effect="non-scaling-stroke"></ellipse></svg><span class="mk" style="left:2%;top:4%;background:#c2410c">3</span></div>
+<div class="note"><i style="background:#c2410c">3</i><span>Raw line items before any summary.</span></div>
+</div>
+<div>
+<div class="lg"><img alt="" decoding="async" loading="lazy" src="assets/logos/uipath.svg"/>UiPath <span class="tag built" style="margin-left:calc(6*var(--k))">The counterexample</span></div>
+<div class="cp" style="width:calc(330*var(--k))"><img alt="UiPath home: top jobs first" decoding="async" height="325" loading="lazy" src="assets/comp-uipath-crop.webp" width="646"/><svg preserveaspectratio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible" viewbox="0 0 100 100"><ellipse cx="36" cy="51" fill="none" rx="38" ry="15" stroke="#111" stroke-width="3.5" vector-effect="non-scaling-stroke"></ellipse></svg><span class="mk" style="left:2%;top:38%;background:#111">4</span></div>
+<div class="note"><i style="background:#111">4</i><span>Top jobs first. The pattern we wanted, applied to decisions.</span></div>
+</div>
+</div>
+</div>
+<div class="thru"><span class="k">Showing everything → what to do next</span><span>Our opening: <b>clean and precise makes us the outlier.</b></span></div>
+<div class="foot"><span>From my competitive analysis. Also reviewed: Dynatrace, Arize, LangChain, CrewAI, AutoGen, Semantic Kernel, Voiceflow, Glean, Langflow, Thunk.AI, OpenAI.</span></div>
+</div></section><section class="s alt" id="s15"><div class="in">
+<span class="eyebrow">Decision · Agent Studio</span>
+<h2 style="font-size:calc(56*var(--fm) + var(--fa));max-width:calc(1200*var(--k))">Conversation over the node builder.</h2>
+<p class="lede" style="margin-top:calc(12*var(--k))">With product and client stakeholders.</p>
+<div class="ba grow" style="margin-top:calc(26*var(--k))">
+<div class="side" style="width:calc(560*var(--k))">
+<div class="hd"><span class="tag before">Before · 5 step wizard and node canvas</span></div>
+<div class="shot" style="flex:1.15;background:#1d1d20"><img alt="Before: 5 step Agent Studio wizard" decoding="async" height="520" loading="lazy" src="assets/before-studio-crop.webp" style="object-position:left top" width="1170"/></div>
+<div class="shot" style="flex:1;background:#1d1d20"><img alt="Before: node canvas orchestration builder" decoding="async" height="1080" loading="lazy" src="assets/nodes-canvas.webp" style="object-position:20% 30%" width="1920"/></div>
+</div>
+<div class="to">→</div>
+<div class="side col">
+<div class="hd"><span class="tag concept">After · Concept · prototype, my design</span></div>
+<div class="shot"><img alt="Agent Studio concept: building an agent from a plain description in chat" decoding="async" height="1080" loading="lazy" src="assets/be-chat.webp" width="1920"/></div>
+</div>
+</div>
+<div class="wnb">
+<div><span class="k">Was</span>A 5 step wizard and a node canvas. A business user had to build an orchestration.</div>
+<div><span class="k">Now</span>Start from intent. AI does the assembly, progress stays visible, then test and submit for review.</div>
+<div><span class="k">Because</span>A business user shouldn't need the same Agent Studio as an engineer.</div>
+</div>
+<div class="foot"><span>The rethink was a group effort with product and client stakeholders. The five stage flow and prototypes are mine.</span></div>
+</div></section><section class="s alt" id="s16"><div class="in">
+<span class="eyebrow">The handoff flow <span class="tag concept">Concept · prototype, my design</span></span>
+<h2>A banker describes a need. A data scientist proves it. A risk manager signs it off.</h2>
+<div class="row grow" style="margin-top:calc(26*var(--k));gap:calc(44*var(--k));margin-bottom:calc(56*var(--k))">
+<div style="width:calc(1000*var(--k))"><div class="ph" style="height:calc(560*var(--k))"><video aria-label="Watch the handoff, end to end" controls height="1080" muted playsinline poster="assets/posters/handoff-flow.webp" preload="none" src="video/handoff-flow.mp4" width="1920"></video><button aria-label="Play video: Watch the handoff, end to end" class="cover" type="button"><img alt="Handoff flow walkthrough video" decoding="async" height="1080" loading="lazy" src="assets/handoff-poster.webp" style="object-position:top left" width="1920"/><div class="play"><i></i><b>Watch the handoff, end to end</b><span>Video · 2 min · recorded walkthrough</span></div></button></div></div>
+<div class="col" style="display:flex;flex-direction:column;gap:calc(26*var(--k));padding-top:calc(4*var(--k))">
+<div><div class="label">1 · Business Expert</div><p style="font-size:calc(19*var(--fm) + var(--fa))">Describes it in plain language. AI drafts the business case.</p></div>
+<div><div class="label">2 · Data Scientist</div><p style="font-size:calc(19*var(--fm) + var(--fa))">Onboards, tests and verifies the agent.</p></div>
+<div><div class="label">3 · Risk Manager</div><p style="font-size:calc(19*var(--fm) + var(--fa))">Approves, and the audit trail records it.</p></div>
+<div style="margin-top:auto"><div class="label" style="margin-bottom:calc(10*var(--k))">How I built it</div><div class="tools"><span class="t"><img alt="" decoding="async" loading="lazy" src="assets/logos/lh-claude-color.svg"/>Claude</span><span class="t"><img alt="" class="mono" decoding="async" loading="lazy" src="assets/logos/figma.svg"/>Figma MCP</span><span class="t"><img alt="" decoding="async" loading="lazy" src="assets/logos/lh-claude-color.svg"/>Claude Code</span><span class="t"><img alt="" decoding="async" loading="lazy" src="assets/logos/lh-cursor.svg"/>Cursor</span><span class="t"><img alt="" class="mono" decoding="async" loading="lazy" src="assets/logos/openai.svg"/>OpenAI Codex</span><span class="t"><img alt="" class="mono" decoding="async" loading="lazy" src="assets/logos/figma.svg"/>Figma</span></div></div>
+</div>
+</div>
+<div class="thru"><span class="k">Showing everything → what to do next</span><span>The business expert says what they need. <b>The platform says who acts next.</b></span></div>
+<div class="foot"><span>Bank branding removed.</span></div>
+</div></section><section class="s" id="s17"><div class="in">
+<span class="eyebrow">Data Scientist <span class="tag built">Built · my design</span></span>
+<h2>The old wizard lied about its own steps. The new one is honest about every one.</h2>
+<div class="row grow" style="margin-top:calc(24*var(--k));gap:calc(36*var(--k))">
+<div class="ba" style="flex:none;width:calc(1000*var(--k))">
+<div class="side" style="width:calc(250*var(--k))">
+<div class="hd"><span class="tag before">Before</span></div>
+<div class="bfact"><div class="big">3 steps shown.</div><p>Step 2 details asked for on step 1. No manual path, no duplicate check.</p></div>
+</div>
+<div class="to">→</div>
+<div class="side col">
+<div class="hd"><span class="tag built">After · Built</span></div>
+<div class="ph" style="flex:1;min-height:0"><video aria-label="Onboard an agent from any platform" controls height="1080" muted playsinline poster="assets/posters/onboarding.webp" preload="none" src="video/onboarding.mp4" width="1920"></video><button aria-label="Play video: Onboard an agent from any platform" class="cover" type="button"><img alt="Agent onboarding flow for the data scientist" decoding="async" height="1500" loading="lazy" src="assets/hires/onboarding.webp" style="object-position:right top" width="2400"/><div class="play"><i></i><b>Onboard an agent from any platform</b><span>Video · 43s · recorded walkthrough</span></div></button></div>
+</div>
+</div>
+<div class="col" style="display:flex;flex-direction:column;gap:calc(12*var(--k))">
+<div class="hd" style="height:calc(26*var(--k));display:flex;align-items:center"><div class="label" style="margin:0">Edge cases designed</div></div>
+<div class="row" style="gap:calc(10*var(--k))">
+<div class="col"><div class="shot" style="height:calc(170*var(--k));background:#1d1d20"><img alt="Edge case: invalid URL" decoding="async" height="534" loading="lazy" src="assets/edge-1.webp" width="370"/></div><p class="cap" style="margin-top:calc(6*var(--k));font-size:calc(14*var(--fm) + var(--fa))">Invalid URL</p></div>
+<div class="col"><div class="shot" style="height:calc(170*var(--k));background:#1d1d20"><img alt="Edge case: duplicate found" decoding="async" height="534" loading="lazy" src="assets/edge-2.webp" width="372"/></div><p class="cap" style="margin-top:calc(6*var(--k));font-size:calc(14*var(--fm) + var(--fa))">Duplicate found</p></div>
+<div class="col"><div class="shot" style="height:calc(170*var(--k));background:#1d1d20"><img alt="Edge case: observe only" decoding="async" height="534" loading="lazy" src="assets/edge-3.webp" width="372"/></div><p class="cap" style="margin-top:calc(6*var(--k));font-size:calc(14*var(--fm) + var(--fa))">Observe only</p></div>
+</div>
+<div style="flex:1;min-height:0;display:flex;flex-direction:column"><div class="shot" style="flex:1;min-height:0;background:#1d1d20"><img alt="Edge case: agent not found" decoding="async" height="534" loading="lazy" src="assets/edge-4.webp" width="958"/></div><p class="cap" style="margin-top:calc(6*var(--k));font-size:calc(14*var(--fm) + var(--fa))">Agent not found</p></div>
+</div>
+</div>
+<div class="wnb" style="margin-bottom:calc(4*var(--k))">
+<div><span class="k">Was</span>The wizard showed 3 steps but asked for step 2 details on step 1. No manual path, no duplicate check.</div>
+<div><span class="k">Now</span>5 honest steps, a manual path, and Continue waits for valid input.</div>
+<div><span class="k">Because</span>The data scientist's question is “Is this agent good enough to trust?” That starts with an honest flow.</div>
+</div>
+<div class="foot"><span>Design counts, not usage data.</span></div>
+</div></section><section class="s alt" id="s18"><div class="in">
+<span class="eyebrow">IT and Risk Manager <span class="tag built">Built · my design</span></span>
+<h2>A bank can't adopt agents it can't govern.</h2>
+<div class="row" style="margin-top:calc(20*var(--k));gap:calc(16*var(--k))">
+<div class="col card" style="padding:calc(14*var(--k)) calc(20*var(--k))"><p style="font-size:calc(16*var(--fm) + var(--fa))"><b>Maker and checker.</b> A second person approves anything high risk.</p></div>
+<div class="col card" style="padding:calc(14*var(--k)) calc(20*var(--k))"><p style="font-size:calc(16*var(--fm) + var(--fa))"><b>Auditors.</b> They can ask about any decision, years later.</p></div>
+<div class="col card" style="padding:calc(14*var(--k)) calc(20*var(--k))"><p style="font-size:calc(16*var(--fm) + var(--fa))"><b>Data sensitivity.</b> Client data decides who may see what.</p></div>
+</div>
+<div class="row grow" style="margin-top:calc(22*var(--k));gap:calc(40*var(--k))">
+<div class="ba col">
+<div class="side" style="width:calc(290*var(--k))">
+<div class="hd"><span class="tag before">Before · prototype</span></div>
+<div class="bfact"><div class="big" style="font-size:calc(29*var(--fm) + var(--fa))">21 roles.<br/>111 permissions.</div><p>No clear view of who could do what.</p></div>
+</div>
+<div class="to">→</div>
+<div class="side col">
+<div class="hd"><span class="tag built">After · Built</span></div>
+<div class="shot"><img alt="Users and roles screen" decoding="async" height="1500" loading="lazy" src="assets/hires/users.webp" width="2400"/></div>
+</div>
+</div>
+<div style="width:calc(280*var(--k));display:flex;flex-direction:column;gap:calc(18*var(--k));padding-top:calc(38*var(--k))">
+<h3 style="font-size:calc(30*var(--fm) + var(--fa));margin:0">Users and roles</h3>
+<div><div class="label">Value</div><p>One place to see and change who can build, deploy and approve.</p></div>
+</div>
+</div>
+<div class="wnb">
+<div><span class="k">Was</span>21 roles and 111 permissions, with no clear view of who could do what.</div>
+<div><span class="k">Now</span>One place to see and change who can build, deploy and approve.</div>
+<div><span class="k">Because</span>A bank can't adopt agents it can't govern. Client data decides who may see what.</div>
+</div>
+<div class="foot"><span>Bank branding removed. Emails redacted.</span></div>
+</div></section><section class="s" id="s19"><div class="in">
+<span class="eyebrow">IT and Risk Manager <span class="tag built">Built · my design</span></span>
+<h2>Approvals Center: nothing high risk runs alone.</h2>
+<div class="row grow" style="margin-top:calc(26*var(--k));gap:calc(40*var(--k))">
+<div class="ba col">
+<div class="side" style="width:calc(290*var(--k))">
+<div class="hd"><span class="tag before">Before · how work ran</span></div>
+<div class="bfact"><div class="big" style="font-size:calc(30*var(--fm) + var(--fa))">Approvals in email threads.</div><p>Agents will touch money and client data.</p></div>
+</div>
+<div class="to">→</div>
+<div class="side col">
+<div class="hd"><span class="tag built">After · Built</span></div>
+<div class="shot"><img alt="Approvals Center queue with evidence next to each decision" decoding="async" height="1500" loading="lazy" src="assets/hires/approvals.webp" width="2400"/></div>
+</div>
+</div>
+<div style="width:calc(280*var(--k));display:flex;flex-direction:column;gap:calc(18*var(--k));padding-top:calc(38*var(--k))">
+<h3 style="font-size:calc(30*var(--fm) + var(--fa));margin:0">Approvals Center</h3>
+<div><div class="label">Value</div><p>Every request waiting on a human in one queue, not in email threads, with the evidence next to the decision.</p></div>
+</div>
+</div>
+<div class="wnb">
+<div><span class="k">Was</span>Approvals were happening in email threads.</div>
+<div><span class="k">Now</span>Every request waiting on a human sits in one queue, with the evidence next to the decision.</div>
+<div><span class="k">Because</span>Agents will touch money and client data. A second person approves anything high risk.</div>
+</div>
+<div class="foot"><span>Bank branding removed. Demo data.</span></div>
+</div></section><section class="s alt" id="s20"><div class="in">
+<span class="eyebrow">IT and Risk Manager <span class="tag built">Built · my design</span></span>
+<h2>Who decided, and can anyone prove it? Now, yes.</h2>
+<div class="row grow" style="margin-top:calc(26*var(--k));gap:calc(40*var(--k))">
+<div class="ba col">
+<div class="side" style="width:calc(290*var(--k))">
+<div class="hd"><span class="tag before">Before · prototype</span></div>
+<div class="bfact"><div class="big" style="font-size:calc(30*var(--fm) + var(--fa))">“Who did what, and when?”</div><p>Regulators ask. There was no answer to give them.</p></div>
+</div>
+<div class="to">→</div>
+<div class="side col">
+<div class="hd"><span class="tag built">After · Built</span></div>
+<div class="shot"><img alt="Audit trail screen filtered by feature, person and severity" decoding="async" height="1500" loading="lazy" src="assets/hires/audit.webp" width="2400"/></div>
+</div>
+</div>
+<div style="width:calc(280*var(--k));display:flex;flex-direction:column;gap:calc(18*var(--k));padding-top:calc(38*var(--k))">
+<h3 style="font-size:calc(30*var(--fm) + var(--fa));margin:0">Audit trail</h3>
+<div><div class="label">Value</div><p>The answer in seconds, filtered by feature, person and severity.</p></div>
+</div>
+</div>
+<div class="wnb" style="margin-bottom:calc(58*var(--k))">
+<div><span class="k">Was</span>No answer to who did what, and when.</div>
+<div><span class="k">Now</span>The answer in seconds, filtered by feature, person and severity.</div>
+<div><span class="k">Because</span>Regulators ask who did what and when. Auditors can ask about any decision, years later.</div>
+</div>
+<div class="thru"><span class="k">Showing everything → what to do next</span><span>Every next step has <b>an owner, and a record.</b></span></div>
+<div class="foot"><span>Bank branding removed. Demo data.</span></div>
+</div></section><section class="s" id="s21"><div class="in">
+<span class="eyebrow">First bank use case <span class="tag built">Built · my design</span></span>
+<h2>KYS, Know Your Supplier: AI due diligence with a second pair of eyes on every case.</h2>
+<div class="row grow" style="margin-top:calc(26*var(--k));gap:calc(26*var(--k));margin-bottom:calc(56*var(--k))">
+<div style="width:calc(900*var(--k))"><div class="ph" style="height:calc(500*var(--k))"><video aria-label="Requester to analyst to checker" controls height="1080" muted playsinline poster="assets/posters/kys-walkthrough.webp" preload="none" src="video/kys-walkthrough.mp4" width="1920"></video><button aria-label="Play video: Requester to analyst to checker" class="cover" type="button"><img alt="KYS case view for the analyst" decoding="async" height="1500" loading="lazy" src="assets/hires/kys-case.webp" style="object-position:top left" width="2400"/><div class="play"><i></i><b>Requester to analyst to checker</b><span>Video · 75s · recorded walkthrough</span></div></button></div></div>
+<div class="col" style="display:flex;flex-direction:column;gap:calc(8*var(--k))">
+<div class="shot" style="height:calc(200*var(--k))"><img alt="KYS requester view with SLA status" decoding="async" height="1500" loading="lazy" src="assets/hires/kys-requester.webp" width="2400"/></div><p class="cap" style="margin-top:calc(4*var(--k))"><b>Requester</b> submits and tracks, with SLA status.</p>
+<div class="shot" style="height:calc(200*var(--k));margin-top:calc(8*var(--k))"><img alt="KYS manager view for reporting and monitoring agents" decoding="async" height="1500" loading="lazy" src="assets/hires/kys-manager.webp" width="2400"/></div><p class="cap" style="margin-top:calc(4*var(--k))"><b>Manager</b> reports and monitors agents.</p>
+</div>
+</div>
+<div class="thru"><span class="k">Showing everything → what to do next</span><span>The case tells the analyst <b>what's left</b>, and the checker <b>what to verify.</b></span></div>
+<div class="foot"><span>Bank branding removed. Demo data.</span></div>
+</div></section><section class="s alt" id="s22"><div class="in">
+<span class="eyebrow">What's next <span class="tag concept">Concept</span></span>
+<h2>The marketing site set the style. The product followed. Hierarchy is next.</h2>
+<div class="row grow" style="margin-top:calc(30*var(--k));gap:calc(26*var(--k))">
+<div style="width:calc(340*var(--k));display:flex;flex-direction:column">
+<div class="shot" style="height:calc(150*var(--k))"><img alt="phtn.ai marketing site" decoding="async" height="1125" loading="lazy" src="assets/phtn-site.webp" width="1800"/></div>
+<p class="cap" style="margin-top:calc(8*var(--k))"><b>1. Marketing site, launched.</b> Set the visual language: dark, gold, precise.</p>
+<div class="shot" style="height:calc(150*var(--k));margin-top:calc(14*var(--k))"><img alt="Restyled AIOps dashboard, 24 widgets at equal weight" decoding="async" height="3799" loading="lazy" src="assets/v3-aiops.webp" width="1920"/></div>
+<p class="cap" style="margin-top:calc(8*var(--k))"><b>2. Product restyle.</b> Same language, but 24 widgets still share equal weight.</p>
+<p style="font-size:calc(17*var(--fm) + var(--fa));margin-top:auto"><b>3. Next: hierarchy.</b> Act, then context, then investigate, one click down.</p>
+</div>
+<div class="col" style="display:flex;flex-direction:column;justify-content:flex-start">
+
+<div class="hgrid">
+<div class="shot" style="align-self:start;border-color:#333"><img alt="AIOps dashboard concept with ranked priorities" decoding="async" height="1055" loading="lazy" src="assets/dashboard-aiops-new.webp" style="height:auto" width="2000"/></div>
+<div class="tl">
+<div class="tierlab" style="top:20%"><b>Tier 1 · Act</b><p>Ranked priorities, each with its metric, the reason and one action. Fixes need approval.</p></div>
+<div class="tierlab" style="top:65%"><b>Tier 2 · Context</b><p>What needs you, what’s done, what’s running.</p></div>
+<div class="tierlab" style="bottom:0"><b>Tier 3 · Investigate</b><p>One click down, or ask the assistant.</p></div>
+</div>
+</div>
+</div>
+</div>
+
+</div></section><section class="s dark" id="s23"><div class="in">
+<span class="eyebrow">Vision <span class="tag concept" style="background:transparent;color:#fff;border-color:#fff">Concept</span></span>
+<h2>Ask "what's most important, and why?" Get the same answer, in any brand.</h2>
+<div class="row grow" style="margin-top:calc(30*var(--k));gap:calc(20*var(--k));margin-bottom:calc(56*var(--k))">
+<div style="width:calc(560*var(--k));display:flex;flex-direction:column">
+<div class="shot" style="height:calc(315*var(--k))"><img alt="phtn.ai chat concept in its own brand" decoding="async" height="1350" loading="lazy" src="assets/concept-chat.webp" style="object-fit:contain;background:#141416" width="2400"/></div>
+<p class="cap" style="color:#a8a29e"><b style="color:#fff">phtn.ai</b>, its own brand</p>
+<p style="margin-top:auto;font-size:calc(18*var(--fm) + var(--fa))">One pattern: ranked answers, cited evidence, human sign off, audit trail. The brand is a theme, not a rebuild.</p>
+<div class="tools" style="margin-top:calc(14*var(--k))"><span class="k">Tools</span><span class="t"><img alt="" decoding="async" loading="lazy" src="assets/logos/lh-claude-color.svg"/>Claude</span><span class="t"><img alt="" class="mono" decoding="async" loading="lazy" src="assets/logos/figma.svg"/>Figma MCP</span><span class="t"><img alt="" decoding="async" loading="lazy" src="assets/logos/lh-claude-color.svg"/>Claude Code</span><span class="t"><img alt="" class="mono" decoding="async" loading="lazy" src="assets/logos/openai.svg"/>OpenAI Codex</span></div>
+</div>
+<div class="col" style="display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:calc(14*var(--k))">
+<div><div class="shot" style="height:calc(230*var(--k))"><img alt="Concept: Ask KYS chat answering what needs action, white labelled for the bank" decoding="async" height="1350" loading="lazy" src="assets/concept-kys.webp" width="2400"/></div><p class="cap" style="color:#a8a29e;margin-top:calc(6*var(--k))"><b style="color:#fff">The bank</b> · white label</p></div>
+<div><div class="shot" style="height:calc(230*var(--k))"><img alt="Hypothetical retail white label palette" decoding="async" height="1350" loading="lazy" src="assets/brand-retail.webp" width="2400"/></div><p class="cap" style="color:#a8a29e;margin-top:calc(6*var(--k))"><b style="color:#fff">Retail</b> · hypothetical</p></div>
+<div><div class="shot" style="height:calc(230*var(--k))"><img alt="Hypothetical airline white label palette" decoding="async" height="1350" loading="lazy" src="assets/brand-airline.webp" width="2400"/></div><p class="cap" style="color:#a8a29e;margin-top:calc(6*var(--k))"><b style="color:#fff">Airline</b> · hypothetical</p></div>
+<div><div class="shot" style="height:calc(230*var(--k))"><img alt="Hypothetical healthcare white label palette" decoding="async" height="1350" loading="lazy" src="assets/brand-health.webp" width="2400"/></div><p class="cap" style="color:#a8a29e;margin-top:calc(6*var(--k))"><b style="color:#fff">Healthcare</b> · hypothetical</p></div>
+</div>
+</div>
+<div class="thru"><span class="k">Showing everything → what to do next</span><span>Ask what matters, <b>get the answer, act.</b></span></div>
+<div class="foot" style="color:#8a867f"><span>Concept: hypothetical white label palettes, not clients. Cycles as an animation in the web version.</span></div>
+</div></section><section class="s alt" id="s24"><div class="in">
+<span class="eyebrow">Measurement</span>
+<h2>The product isn't live yet. Here's how I'll know it's working.</h2>
+<div class="row grow" style="margin-top:calc(30*var(--k));gap:calc(56*var(--k))">
+<div class="col">
+<table class="t">
+<tr><th>Metric</th><th>What it tells us</th></tr>
+<tr><td data-label="Metric">Time to insight</td><td data-label="What it tells us">Seconds from landing to knowing what needs action</td></tr>
+<tr><td data-label="Metric">Decision confidence</td><td data-label="What it tells us">Self rated, after each approve or reject</td></tr>
+<tr><td data-label="Metric">Action rate</td><td data-label="What it tells us">Share of surfaced items acted on vs ignored</td></tr>
+<tr><td data-label="Metric">Chat resolution</td><td data-label="What it tells us">Questions answered without leaving the chat</td></tr>
+<tr><td data-label="Metric">Approval rate trend</td><td data-label="What it tells us">Are agents earning more autonomy over time?</td></tr>
+<tr><td data-label="Metric">Time per step, deviations</td><td data-label="What it tells us">Where workflows stall or get overridden</td></tr>
+</table>
+</div>
+<div style="width:calc(500*var(--k));display:flex;flex-direction:column;gap:calc(18*var(--k))">
+<div class="card" style="padding:calc(24*var(--k)) calc(28*var(--k))"><h3>Baseline</h3><p style="font-size:calc(18*var(--fm) + var(--fa))">The 50 audit findings, and today's equal weight dashboards.</p></div>
+<div class="card" style="padding:calc(24*var(--k)) calc(28*var(--k))"><h3>Who tests it</h3><p style="font-size:calc(18*var(--fm) + var(--fa))">Photon staff as stand ins now, then the bank's subject matter experts at launch, then practitioners outside Photon.</p></div>
+<div class="card" style="padding:calc(24*var(--k)) calc(28*var(--k))"><h3>Status</h3><p style="font-size:calc(18*var(--fm) + var(--fa))">Research plan written. Approval to run it with first customers is pending.</p></div>
+</div>
+</div>
+
+</div></section><section class="s dark" id="s25"><div class="in">
+<span class="eyebrow">Outcomes so far</span>
+<h2>What changed because design was in the room.</h2>
+<div class="row" style="margin-top:calc(50*var(--k));gap:calc(22*var(--k))">
+<div class="col card" style="background:#1c1c1c;border-color:#333"><div class="num" style="color:#fff">50</div><p style="margin-top:calc(14*var(--k))">findings turned into a plan leadership acted on</p></div>
+<div class="col card" style="background:#1c1c1c;border-color:#333"><div class="num" style="color:#fff">1</div><p style="margin-top:calc(14*var(--k))">direction adopted: manual, digital, tool agnostic</p></div>
+<div class="col card" style="background:#1c1c1c;border-color:#333"><div class="num" style="color:#fff">5</div><p style="margin-top:calc(14*var(--k))">areas of my design shipped, including a bank app</p></div>
+</div>
+<div class="grow" style="display:flex;align-items:center">
+<p style="font-size:calc(34*var(--fm) + var(--fa));line-height:1.35;color:#fff;font-weight:600;max-width:calc(1250*var(--k))">In an engineering first culture, a critique only lands when it arrives with a plan, and the next step is small enough to say yes to.</p>
+</div>
+
+</div></section></main><footer class="site-foot"><div class="wrap"><span>Thomas Evans · <a href="https://thomasevansuxdesign.com">thomasevansuxdesign.com</a> · phtn.ai</span></div></footer></body>
+</html>
