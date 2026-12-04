@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>AIOps dashboard · theme mockup</title>
+<!--
+  Themeable recreation of the AIOps dashboard concept (hero image).
+  Pick a theme with ?theme=phtn|bank|retail|airline|health
+  Rendered to the case study's Vision section at 1690x888 @2x.
+-->
+<style>
+:root{
+  /* phtn.ai: dark + gold (matches the hero) */
+  --bg:#151618; --side:#18191c; --card:#1c1d20; --card2:#202125; --line:#2c2d31; --line2:#3a3b40;
+  --text:#f4f4f5; --muted:#a1a1aa; --faint:#8b8b93;
+  --accent:#f9bb7c; --accent-ink:#1a1206; --accent-text:#f5c451; --accent-soft:rgba(249,187,124,.07);
+  --warn:#f5c451; --ok:#6ee7a8; --info:#8ab4ff;
+  --btn:#26272b; --btn-ink:#f4f4f5;
+}
+[data-theme=bank],[data-theme=retail],[data-theme=airline],[data-theme=health]{
+  --bg:#ffffff; --side:#f8f9fb; --card:#ffffff; --card2:#ffffff; --line:#e4e7ec; --line2:#d0d5dd;
+  --text:#101828; --muted:#475467; --faint:#667085;
+  --accent-ink:#ffffff;
+  --warn:#b54708; --ok:#067647; --info:#175cd3;
+  --btn:#ffffff; --btn-ink:#101828;
+}
+[data-theme=bank]   {--accent:#1c4a7a; --accent-text:#1c4a7a; --accent-soft:rgba(28,74,122,.06)}
+[data-theme=retail] {--accent:#111827; --accent-text:#111827; --accent-soft:rgba(17,24,39,.04)}
+[data-theme=airline]{--accent:#6a2aa2; --accent-text:#6a2aa2; --accent-soft:rgba(106,42,162,.06)}
+[data-theme=health] {--accent:#00807a; --accent-text:#00807a; --accent-soft:rgba(0,128,122,.06)}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1690px;height:888px;overflow:hidden}
+body{background:var(--bg);color:var(--text);font:14px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;display:flex}
+.main{flex:1;padding:0 28px}
+.top{height:64px;display:flex;align-items:center;border-bottom:1px solid var(--line);gap:12px}
+.crumb{font-size:16px;color:var(--muted)} .crumb b{color:var(--text);font-weight:600}
+.brand{display:none;align-items:center;gap:8px;font-weight:700;font-size:15px;padding-right:14px;margin-right:2px;border-right:1px solid var(--line)}
+.brand i{width:24px;height:24px;border-radius:6px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:800}
+[data-theme]:not([data-theme=phtn]) .brand{display:flex}
+.sp{flex:1}
+.ghost{border:1px solid var(--line2);border-radius:6px;padding:8px 10px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+.btn{background:var(--btn);color:var(--btn-ink);border:1px solid var(--line2);border-radius:8px;padding:11px 18px;font-size:15px;font-weight:500}
+h1{font-size:31px;font-weight:600;letter-spacing:-.02em;margin:38px 0 34px}
+.row{display:flex;align-items:baseline;justify-content:space-between}
+h2{font-size:22px;font-weight:600;letter-spacing:-.01em}
+.note{color:var(--muted);font-size:14.5px}
+.pri{display:grid;grid-template-columns:704px 1fr;gap:12px;margin-top:22px;height:354px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px}
+.p1{position:relative;border-left:4px solid var(--accent);background:linear-gradient(135deg,var(--accent-soft),transparent 70%),var(--card);padding:30px 28px 26px;display:flex;flex-direction:column}
+.eb{font-size:12.5px;letter-spacing:.14em;color:var(--faint);text-transform:uppercase}
+.p1 .eb{color:var(--accent-text)}
+.p1 h3{font-size:31px;font-weight:600;letter-spacing:-.015em;margin-top:24px}
+.p1 p{color:var(--muted);font-size:17px;margin-top:20px}
+.acc{color:var(--accent-text)}
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between}
+.na{color:var(--warn);font-size:13px;font-weight:500}
+.p1 .na{color:var(--accent-text)}
+.cta{background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:15px;border-radius:8px;padding:15px 22px;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--accent)}
+.stack{display:grid;grid-template-rows:1fr 1fr;gap:12px}
+.pn{padding:20px 22px 16px;display:flex;flex-direction:column}
+.pn h3{font-size:19px;font-weight:600;margin-top:10px}
+.pn p{color:var(--muted);font-size:13.5px;margin-top:8px}
+.sm{border:1px solid var(--line2);border-radius:7px;padding:8px 13px;font-size:13.5px;background:var(--btn);color:var(--btn-ink)}
+.act{color:var(--muted);font-size:14.5px;margin:18px 0 20px}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ac{padding:18px 18px 16px;height:218px;display:flex;flex-direction:column}
+.dot{font-size:14.5px;font-weight:500;display:flex;align-items:center;gap:8px}
+.dot:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.n{font-size:28px;font-weight:500;margin-top:8px}
+.sub{color:var(--muted);font-size:12.5px;margin-top:6px}
+.li{font-size:13.5px;margin-top:16px;line-height:1.65;color:var(--text);opacity:.92}
+.lk{margin-top:auto;font-size:14.5px;font-weight:500}
+.w{color:var(--warn)} .g{color:var(--ok)} .b{color:var(--info)}
+aside{width:396px;background:var(--side);border-left:1px solid var(--line);display:flex;flex-direction:column}
+.ah{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;border-bottom:1px solid var(--line)}
+.ah b{font-size:17px;font-weight:600;display:flex;gap:7px;align-items:center}
+.ah b span{color:var(--accent-text)}
+.ah small{color:var(--muted);font-size:13px}
+.ab{padding:26px 22px;flex:1}
+.ic{width:38px;height:38px;border:1px solid var(--line2);border-radius:8px;display:grid;place-items:center;color:var(--accent-text);font-size:18px}
+.ab h4{font-size:23px;font-weight:600;letter-spacing:-.01em;margin-top:22px;line-height:1.35}
+.ab p{color:var(--muted);font-size:14.5px;margin-top:12px;line-height:1.6}
+.af{border-top:1px solid var(--line);padding:20px 20px 0}
+.in{border:1px solid var(--line2);border-radius:8px;height:96px;padding:14px;color:var(--faint);font-size:14.5px;background:var(--card)}
+.sr{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.sr small{color:var(--faint);font-size:12.5px}
+.send{background:var(--accent);color:var(--accent-ink);font-weight:600;border-radius:8px;padding:11px 16px;font-size:15px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.chip{border:1px solid var(--line2);border-radius:7px;padding:10px;font-size:12.5px;display:flex;justify-content:space-between;background:var(--card)}
+</style>
+</head>
+<body>
+<div class="main">
+  <div class="top">
+    <span class="brand"><i id="mk">G</i><span id="bn">Global Bank</span></span>
+    <span class="crumb">Dashboards / <b>AIOps</b></span>
+    <span class="sp"></span>
+    <span class="ghost">SOURCE SNAPSHOT</span>
+    <span class="btn">Reset demo</span>
+  </div>
+  <h1>AIOps dashboard</h1>
+  <div class="row"><h2>Top priorities</h2><span class="note">AI recommendations · approval required for fixes</span></div>
+  <div class="pri">
+    <div class="card p1">
+      <div class="eb">Priority 1 · Proposed</div>
+      <h3>Hallucination Rate <span class="acc">4.2%</span></h3>
+      <p>Incorrect skill reference is flagged in the example.</p>
+      <div class="foot"><span class="na">Needs attention</span><span class="cta">Investigate →</span></div>
+    </div>
+    <div class="stack">
+      <div class="card pn">
+        <div class="eb">Priority 2 · Proposed</div>
+        <h3>Anomaly Alerts <span class="acc">1</span></h3>
+        <p>A faithfulness drop is flagged for Interview Coordinator.</p>
+        <div class="foot"><span class="na">Needs attention</span><span class="sm">Investigate →</span></div>
+      </div>
+      <div class="card pn">
+        <div class="eb">Priority 3 · Proposed</div>
+        <h3>Guardrails Breaches <span class="acc">23</span></h3>
+        <p>The example describes these as blocked prompts (toxic, PII).</p>
+        <div class="foot"><span class="na">Review blocks</span><span class="sm">Investigate →</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="act">Activity · Illustrative demo data</div>
+  <div class="acts">
+    <div class="card ac"><span class="dot w">Needs your judgement</span><div class="n w">2</div><div class="sub">Proposed fixes awaiting your decision</div><div class="li">Approve source-reference validation<br/>Approve availability validation</div><div class="lk w">View 2 decisions →</div></div>
+    <div class="card ac"><span class="dot g">Handled without you</span><div class="n g">4</div><div class="sub">Read-only checks completed</div><div class="li">Source attribution check completed<br/>Availability records checked</div><div class="lk g">View 4 completed tasks →</div></div>
+    <div class="card ac"><span class="dot b">Running</span><div class="n b">2</div><div class="sub">Read-only monitoring in progress</div><div class="li">Checking source coverage<br/>Reviewing blocked-event patterns</div><div class="lk b">View 2 running tasks →</div></div>
+  </div>
+</div>
+<aside>
+  <div class="ah"><b><span>✦</span>AIOps assistant</b><small>New chat</small></div>
+  <div class="ab">
+    <div class="ic">✦</div>
+    <h4>What would you like to explore?</h4>
+    <p>Ask about a metric, shape your dashboard, or investigate a priority.</p>
+  </div>
+  <div class="af">
+    <div class="in">Ask about your agents or metrics…</div>
+    <div class="sr"><small>Enter to send · Shift + Enter for a new line</small><span class="send">Send ↑</span></div>
+    <div class="chips"><span class="chip">Explain the top priority <span>↗</span></span><span class="chip">Explore agent quality <span>↗</span></span><span class="chip">Review guardrails <span>↗</span></span><span class="chip">Build a dashboard <span>↗</span></span></div>
+  </div>
+</aside>
+<script>
+const t=new URLSearchParams(location.search).get('theme')||'phtn';
+document.documentElement.dataset.theme=t;
+const ac=new URLSearchParams(location.search).get('accent');
+if(ac){const r=document.documentElement.style;r.setProperty('--accent','#'+ac);r.setProperty('--accent-text','#'+ac);}
+const names={bank:['G','Global Bank'],retail:['R','Retail'],airline:['A','Airline'],health:['H','Healthcare']};
+if(names[t]){mk.textContent=names[t][0];bn.textContent=names[t][1]}
+</script>
+</body>
+</html>
